@@ -1,3 +1,5 @@
+# Shrey Singh (84334531)
+
 # Time-Series Modelling with Deep Learning: Transformer Classification and LSTM Forecasting
 
 CMPE 401 – Instructor-defined Project 2
